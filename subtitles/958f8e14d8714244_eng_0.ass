@@ -1,0 +1,368 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:11.01,0:00:15.05,Default,,0,0,0,,ONCE I'VE DRAINED THE ENERGY\NFROM 50,000 BARRELS OF OIL,
+Dialogue: 0,0:00:15.13,0:00:18.93,Default,,0,0,0,,I'LL FLOOD THE CITY\NIN NEVER-ENDING DAYLIGHT!
+Dialogue: 0,0:00:19.17,0:00:20.17,Default,,0,0,0,,HUH?
+Dialogue: 0,0:00:25.61,0:00:26.81,Default,,0,0,0,,YOU KNOW, DR. LIGHT,
+Dialogue: 0,0:00:26.97,0:00:28.69,Default,,0,0,0,,FOR A GUY OBSESSED\NWITH ILLUMINATION,
+Dialogue: 0,0:00:28.93,0:00:29.81,Default,,0,0,0,,YOU'RE NOT VERY BRIGHT.
+Dialogue: 0,0:00:30.29,0:00:31.89,Default,,0,0,0,,NEXT TIME YOU'RE LOOKING\NTO STEAL SOMETHING,
+Dialogue: 0,0:00:32.05,0:00:33.13,Default,,0,0,0,,YOU MIGHT WANT TO PICK A TARGET
+Dialogue: 0,0:00:33.29,0:00:34.85,Default,,0,0,0,,WE CAN'T SEE\NFROM OUR LIVING ROOM.
+Dialogue: 0,0:00:35.21,0:00:37.17,Default,,0,0,0,,OH, WELL, UM...
+Dialogue: 0,0:00:40.45,0:00:42.17,Default,,0,0,0,,THAT'S A REAL PRETTY\NLIGHT SHOW,
+Dialogue: 0,0:00:42.33,0:00:44.13,Default,,0,0,0,,BUT SOUND PACKS A BIGGER PUNCH!
+Dialogue: 0,0:00:45.13,0:00:46.05,Default,,0,0,0,,UHH!
+Dialogue: 0,0:00:46.21,0:00:46.89,Default,,0,0,0,,AAH!
+Dialogue: 0,0:00:47.25,0:00:49.13,Default,,0,0,0,,AAH!
+Dialogue: 0,0:00:53.69,0:00:54.69,Default,,0,0,0,,UNH! UNH!
+Dialogue: 0,0:00:58.25,0:00:59.33,Default,,0,0,0,,RAH!
+Dialogue: 0,0:00:59.73,0:01:00.81,Default,,0,0,0,,AAH!
+Dialogue: 0,0:01:00.97,0:01:02.13,Default,,0,0,0,,WE NEED TO DRAW HIS FIRE.
+Dialogue: 0,0:01:02.81,0:01:03.65,Default,,0,0,0,,YOU'VE GOT IT.
+Dialogue: 0,0:01:03.81,0:01:06.29,Default,,0,0,0,,DUDE! NICE PAJAMAS!\NDO THEY GLOW IN THE DARK?
+Dialogue: 0,0:01:06.45,0:01:07.21,Default,,0,0,0,,AAH!
+Dialogue: 0,0:01:07.37,0:01:09.29,Default,,0,0,0,,[SQUEAKING]
+Dialogue: 0,0:01:09.57,0:01:10.37,Default,,0,0,0,,Um-u
+Dialogue: 0,0:01:10.53,0:01:11.77,Default,,0,0,0,,UHH! OH!
+Dialogue: 0,0:01:12.33,0:01:13.65,Default,,0,0,0,,UNH! UNH!
+Dialogue: 0,0:01:13.77,0:01:14.73,Default,,0,0,0,,AAH!
+Dialogue: 0,0:01:15.21,0:01:16.37,Default,,0,0,0,,UHH! UHH...
+Dialogue: 0,0:01:19.73,0:01:20.77,Default,,0,0,0,,AAH!
+Dialogue: 0,0:01:23.49,0:01:24.77,Default,,0,0,0,,UHH! UHH...
+Dialogue: 0,0:01:26.05,0:01:26.97,Default,,0,0,0,,um-u
+Dialogue: 0,0:01:27.61,0:01:29.41,Default,,0,0,0,,NO ONE DEFEATS DR. LIGHT!
+Dialogue: 0,0:01:29.73,0:01:31.37,Default,,0,0,0,,NO ONE! HUH?
+Dialogue: 0,0:01:32.25,0:01:33.33,Default,,0,0,0,,REMEMBER ME?
+Dialogue: 0,0:01:36.01,0:01:37.25,Default,,0,0,0,,I'D LIKE TO GO\NTO JAIL NOW, PLEASE?
+Dialogue: 0,0:01:40.41,0:01:41.45,Default,,0,0,0,,ALL RIGHT!
+Dialogue: 0,0:01:41.61,0:01:43.85,Default,,0,0,0,,THE BUTT-KICKING'S OVER,\NAND IT'S ALMOST MIDNIGHT.
+Dialogue: 0,0:01:44.09,0:01:46.69,Default,,0,0,0,,TIME FOR DONUTS! YEAH!
+Dialogue: 0,0:01:47.21,0:01:48.61,Default,,0,0,0,,I'LL SEE YOU\NBACK AT THE TOWER.
+Dialogue: 0,0:01:49.25,0:01:50.33,Default,,0,0,0,,BUT, RAVEN...
+Dialogue: 0,0:01:50.49,0:01:52.53,Default,,0,0,0,,YOU DO NOT WISH TO ENJOY\NTHE NUTS OF DOUGH?
+Dialogue: 0,0:01:52.89,0:01:55.57,Default,,0,0,0,,IT IS LIKE EATING\NSWEET TINY WHEELS.
+Dialogue: 0,0:01:56.29,0:01:58.93,Default,,0,0,0,,I JUST WANT TO GET HOME\NBEFORE TOMORROW COMES.
+Dialogue: 0,0:01:59.89,0:02:01.81,Default,,0,0,0,,WHAT'S SO SPECIAL\NABOUT TOMORROW?
+Dialogue: 0,0:02:07.57,0:02:09.33,Default,,0,0,0,,[RUMBUNG]
+Dialogue: 0,0:02:14.01,0:02:16.81,Default,,0,0,0,,THE DAY HAS BEGUN.
+Dialogue: 0,0:02:22.21,0:02:26.61,Default,,0,0,0,,{\i1}IJ' WHEN THERE'S TROUBLE,\NYOU KNOW WHO TO CALL N'{\i0}
+Dialogue: 0,0:02:26.77,0:02:27.85,Default,,0,0,0,,{\i1}IJ' TEEN TITANS H'{\i0}
+Dialogue: 0,0:02:28.01,0:02:32.17,Default,,0,0,0,,{\i1}IJ' FROM THEIR TOWER\NTHEY CAN SEE IT ALL IJ'{\i0}
+Dialogue: 0,0:02:32.49,0:02:33.65,Default,,0,0,0,,{\i1}IJ' TEEN TITANS H'{\i0}
+Dialogue: 0,0:02:33.81,0:02:36.33,Default,,0,0,0,,{\i1}H' WHEN THERE'S EVIL\NON THE ATTACK H'{\i0}
+Dialogue: 0,0:02:36.61,0:02:39.09,Default,,0,0,0,,{\i1}IJ' YOU CAN REST KNOWING\NTHEY'VE GOT YOUR BA CK IJ'{\i0}
+Dialogue: 0,0:02:39.25,0:02:43.57,Default,,0,0,0,,{\i1}H' 'CAUSE WHEN THE WORLD\NNEEDS HEROES ON PATROL H'{\i0}
+Dialogue: 0,0:02:43.73,0:02:45.77,Default,,0,0,0,,{\i1}IJ' TEEN TITANS GO! IJ'{\i0}
+Dialogue: 0,0:02:47.37,0:02:51.69,Default,,0,0,0,,{\i1}IJ' WITH THEIR SUPERPOWERS\NTHEY UNITE N'{\i0}
+Dialogue: 0,0:02:51.97,0:02:52.89,Default,,0,0,0,,{\i1}IJ' TEEN TITANS H'{\i0}
+Dialogue: 0,0:02:53.05,0:02:57.49,Default,,0,0,0,,{\i1}H' NEVER META VILLAIN\NTHAT THEY LIKED N'{\i0}
+Dialogue: 0,0:02:57.65,0:02:58.73,Default,,0,0,0,,{\i1}IJ' TEEN TITANS H'{\i0}
+Dialogue: 0,0:02:58.89,0:03:01.37,Default,,0,0,0,,{\i1}IJ' THEY'VE GOT\NTHE BAD GUYS ON THE RUN H'{\i0}
+Dialogue: 0,0:03:01.53,0:03:04.05,Default,,0,0,0,,{\i1}IJ' THEY NEVER STOP\NTILL THE JOB GETS DONE H'{\i0}
+Dialogue: 0,0:03:04.21,0:03:08.61,Default,,0,0,0,,{\i1}H' 'CAUSE WHEN THE WORLD\NIS LOSING ALL CONTROL IJ'{\i0}
+Dialogue: 0,0:03:08.77,0:03:10.81,Default,,0,0,0,,{\i1}IJ' TEEN TITANS GO! IJ'{\i0}
+Dialogue: 0,0:03:12.57,0:03:14.41,Default,,0,0,0,,{\i1}IJ' 1, 2, 3, 4, GO! N'{\i0}
+Dialogue: 0,0:03:14.57,0:03:15.73,Default,,0,0,0,,{\i1}TEEN TITANS!{\i0}
+Dialogue: 0,0:03:22.73,0:03:25.13,Default,,0,0,0,,[TICKING]
+Dialogue: 0,0:03:33.33,0:03:34.37,Default,,0,0,0,,6:00 P.M.
+Dialogue: 0,0:03:34.53,0:03:36.65,Default,,0,0,0,,JUST 6 MORE HOURS,\NAND IT WILL BE OVER.
+Dialogue: 0,0:03:36.81,0:03:37.69,Default,,0,0,0,,6 MORE_.
+Dialogue: 0,0:03:37.85,0:03:38.61,Default,,0,0,0,,[BANG]
+Dialogue: 0,0:03:39.13,0:03:40.41,Default,,0,0,0,,HELLO?
+Dialogue: 0,0:04:00.25,0:04:01.41,Default,,0,0,0,,SURPRISE!!
+Dialogue: 0,0:04:01.61,0:04:02.57,Default,,0,0,0,,AAH!
+Dialogue: 0,0:04:02.97,0:04:04.53,Default,,0,0,0,,UH...RAVEN?
+Dialogue: 0,0:04:04.93,0:04:06.81,Default,,0,0,0,,IT IS MERELY US, YOUR FRIENDS,
+Dialogue: 0,0:04:06.97,0:04:09.41,Default,,0,0,0,,WITH WARM WISHES\NFOR THE DAY OF YOUR BIRTH.
+Dialogue: 0,0:04:10.01,0:04:12.53,Default,,0,0,0,,I TOLD YOU A SURPRISE PARTY\NWAS A BAD IDEA.
+Dialogue: 0,0:04:13.73,0:04:15.89,Default,,0,0,0,,-AAH!\N-HOW DID YOU KNOW IT WAS MY BIRTHDAY?
+Dialogue: 0,0:04:16.81,0:04:18.17,Default,,0,0,0,,UM, REMEMBER LAST NIGHT
+Dialogue: 0,0:04:18.33,0:04:20.33,Default,,0,0,0,,HOW YOU MADE THAT BIG DEAL\NABOUT TOMORROW?
+Dialogue: 0,0:04:20.49,0:04:22.25,Default,,0,0,0,,WELL, WE STARTED WONDERING\NWHAT TOMORROW WAS,
+Dialogue: 0,0:04:22.41,0:04:23.73,Default,,0,0,0,,SO WE DID SOME SNOOPING.
+Dialogue: 0,0:04:23.85,0:04:24.49,Default,,0,0,0,,[GROWLING]
+Dialogue: 0,0:04:24.65,0:04:26.29,Default,,0,0,0,,OK, I DID SOME SNOOPING.
+Dialogue: 0,0:04:26.45,0:04:27.73,Default,,0,0,0,,AND I SORT OF FOUND\NA RESTRICTED FILE
+Dialogue: 0,0:04:27.89,0:04:29.97,Default,,0,0,0,,{\i1}IN THE OFF-LIMITS AREA\NOF THE TITANS' COMPUTER.{\i0}
+Dialogue: 0,0:04:30.13,0:04:32.41,Default,,0,0,0,,{\i1}IT KIND OF HAD\NYOUR BIRTHDAY ON IT.{\i0}
+Dialogue: 0,0:04:32.89,0:04:35.89,Default,,0,0,0,,AND WE HAVE BEEN PREPARING\NYOUR CELEBRATION EVER SINCE.
+Dialogue: 0,0:04:36.45,0:04:38.33,Default,,0,0,0,,WE PUT UP TONS OF DECORATIONS.
+Dialogue: 0,0:04:38.57,0:04:42.37,Default,,0,0,0,,I BAKED MY FAMOUS 8-LAYER CAKE\NWITH 3 KINDS OF FROSTING.
+Dialogue: 0,0:04:42.53,0:04:44.09,Default,,0,0,0,,AND I HAVE ASSEMBLED FOR YOU
+Dialogue: 0,0:04:44.25,0:04:46.89,Default,,0,0,0,,A TRADITIONAL\NTAMARAN IAN TH ROKNAR:
+Dialogue: 0,0:04:47.05,0:04:48.81,Default,,0,0,0,,THE CROWN OF MEAT!
+Dialogue: 0,0:04:50.81,0:04:52.85,Default,,0,0,0,,I HOPE THIS IS OK. WE JUST--
+Dialogue: 0,0:04:53.01,0:04:54.25,Default,,0,0,0,,NO, IT'S NOT.
+Dialogue: 0,0:04:54.73,0:04:58.09,Default,,0,0,0,,LOOK, I REALLY APPRECIATE\NWHAT YOU'RE TRYING TO DO HERE,
+Dialogue: 0,0:04:58.45,0:05:00.61,Default,,0,0,0,,BUT I'M NOT INTERESTED.
+Dialogue: 0,0:05:01.33,0:05:03.97,Default,,0,0,0,,BUT THERE WILL BE MUSIC,\NAND THE ICED CREAM,
+Dialogue: 0,0:05:04.13,0:05:07.89,Default,,0,0,0,,AND A STRANGE GAME INVOLVING\NPINS AND THE BEHIND OF A DONKEY.
+Dialogue: 0,0:05:08.17,0:05:10.85,Default,,0,0,0,,WE GOT A PINATA\NSHAPED LIKE BEAST BOY.
+Dialogue: 0,0:05:11.05,0:05:12.25,Default,,0,0,0,,YOU KNOW YOU WANT TO SMACK IT.
+Dialogue: 0,0:05:12.65,0:05:14.41,Default,,0,0,0,,I SAID, "NO."
+Dialogue: 0,0:05:14.57,0:05:15.49,Default,,0,0,0,,COME ON, RAVEN.
+Dialogue: 0,0:05:15.65,0:05:17.37,Default,,0,0,0,,I KNOW YOU HATE FUN,\NBUT IT'S YOUR BIRTHDAY.
+Dialogue: 0,0:05:17.53,0:05:18.73,Default,,0,0,0,,IT'S SPECIAL.
+Dialogue: 0,0:05:18.93,0:05:20.09,Default,,0,0,0,,YOU CAN'T LET THIS DAY\NEND WITHOUT--
+Dialogue: 0,0:05:20.17,0:05:21.13,Default,,0,0,0,,NO!!
+Dialogue: 0,0:05:32.73,0:05:35.53,Default,,0,0,0,,I TOLD YOU A SURPRISE PARTY\NWAS A BAD IDEA.
+Dialogue: 0,0:05:35.69,0:05:36.73,Default,,0,0,0,,GIVE IT A REST.
+Dialogue: 0,0:05:38.13,0:05:39.73,Default,,0,0,0,,RAVEN! WHAT'S WRONG?
+Dialogue: 0,0:05:40.29,0:05:42.17,Default,,0,0,0,,I JUST DON'T LIKE PARTIES.
+Dialogue: 0,0:05:42.81,0:05:44.61,Default,,0,0,0,,IT'S MORE THAN THAT.\NI CAN TELL.
+Dialogue: 0,0:05:44.77,0:05:47.77,Default,,0,0,0,,WE HAVE A BOND, REMEMBER?\NYOU'VE BEEN INSIDE MY MIND.
+Dialogue: 0,0:05:48.13,0:05:49.49,Default,,0,0,0,,LET ME INSIDE YOURS.
+Dialogue: 0,0:05:49.65,0:05:51.73,Default,,0,0,0,,ROBIN, YOU KNOW ME\NBETTER THAN ANYONE.
+Dialogue: 0,0:05:51.97,0:05:54.81,Default,,0,0,0,,YOU SHOULD KNOW THERE ARE PLACES\NIN MY MIND WHERE YOU CAN'T GO.
+Dialogue: 0,0:05:54.97,0:05:56.57,Default,,0,0,0,,WHERE NO ONE SHOULD EVER GO.
+Dialogue: 0,0:05:56.93,0:05:58.05,Default,,0,0,0,,I'M WILLING TO TRY IF YOU'LL--
+Dialogue: 0,0:05:58.21,0:05:58.97,Default,,0,0,0,,I CAN'T.
+Dialogue: 0,0:05:59.13,0:06:00.53,Default,,0,0,0,,TELL ME WHAT'S GOING ON.
+Dialogue: 0,0:06:00.73,0:06:02.29,Default,,0,0,0,,JUST TRUST ME.
+Dialogue: 0,0:06:02.45,0:06:04.53,Default,,0,0,0,,IF YOU KNEW ANYTHING\NABOUT THE DAY OF MY BIRTH,
+Dialogue: 0,0:06:04.89,0:06:06.81,Default,,0,0,0,,YOU'D KNOW\NTHERE'S NOTHING TO CELEBRATE.
+Dialogue: 0,0:06:11.09,0:06:13.05,Default,,0,0,0,,[TAPPING NOISE]
+Dialogue: 0,0:06:18.89,0:06:20.65,Default,,0,0,0,,CAN'T THIS THING\NGO ANY FASTER?!
+Dialogue: 0,0:06:20.81,0:06:22.89,Default,,0,0,0,,OH, I JUST WANT\NTHIS DAY TO BE OVER!
+Dialogue: 0,0:06:23.33,0:06:25.69,Default,,0,0,0,,RELAX. ONLY A FEW HOURS TO GO.
+Dialogue: 0,0:06:26.29,0:06:27.93,Default,,0,0,0,,IT MIGHT NOT EVEN HAPPEN.
+Dialogue: 0,0:06:28.09,0:06:30.33,Default,,0,0,0,,FOCUS. MEDITATE.
+Dialogue: 0,0:06:30.53,0:06:32.33,Default,,0,0,0,,LT'LL BE MIDNIGHT\NBEFORE YOU KNOW IT.
+Dialogue: 0,0:06:32.49,0:06:35.33,Default,,0,0,0,,{\i1}AZARA TH, METRION, ZINTHOS.{\i0}
+Dialogue: 0,0:06:35.85,0:06:38.21,Default,,0,0,0,,{\i1}AZARA TH, METRION, ZINTHOS.{\i0}
+Dialogue: 0,0:06:38.53,0:06:39.21,Default,,0,0,0,,{\i1}AZA--{\i0}
+Dialogue: 0,0:06:39.37,0:06:41.13,Default,,0,0,0,,Icouens]
+Dialogue: 0,0:06:45.41,0:06:48.77,Default,,0,0,0,,{\i1}[VOICE] WHAT YOU HAVE\NCONCEALED, YOU SHALL BECOME.{\i0}
+Dialogue: 0,0:06:48.93,0:06:51.17,Default,,0,0,0,,{\i1}YOU HAVE NO OTHER CHOICE.{\i0}
+Dialogue: 0,0:06:51.33,0:06:54.13,Default,,0,0,0,,{\i1}YOUR DESTINY WILL BE FULFILLED.{\i0}
+Dialogue: 0,0:06:59.61,0:07:01.69,Default,,0,0,0,,{\i1}THE PORTAL MUST BE OPENED!{\i0}
+Dialogue: 0,0:07:01.85,0:07:02.65,Default,,0,0,0,,[GASPING]
+Dialogue: 0,0:07:02.89,0:07:04.21,Default,,0,0,0,,NO!!
+Dialogue: 0,0:07:14.25,0:07:15.13,Default,,0,0,0,,[KNOCK ON DOOR]
+Dialogue: 0,0:07:16.89,0:07:17.77,Default,,0,0,0,,I HEARD YOU SCREAM!
+Dialogue: 0,0:07:17.93,0:07:19.85,Default,,0,0,0,,[ALARM BLARING]
+Dialogue: 0,0:07:20.25,0:07:21.01,Default,,0,0,0,,TROUBLE.
+Dialogue: 0,0:07:21.17,0:07:23.09,Default,,0,0,0,,[DOGS BARKING]
+Dialogue: 0,0:07:24.29,0:07:26.57,Default,,0,0,0,,SO, WHO'S THE BAD GUY DU JOUR?
+Dialogue: 0,0:07:26.77,0:07:29.01,Default,,0,0,0,,GIZMO? MAD MOD? KILLER MOTH?
+Dialogue: 0,0:07:29.49,0:07:30.65,Default,,0,0,0,,THE REPORT SIMPLY STATED
+Dialogue: 0,0:07:30.81,0:07:31.77,Default,,0,0,0,,THERE WAS AN INTRUDER.
+Dialogue: 0,0:07:31.93,0:07:32.97,Default,,0,0,0,,WELL, WHOEVER IT IS,
+Dialogue: 0,0:07:33.13,0:07:34.81,Default,,0,0,0,,WE'RE GOING TO TOTALLY\NKICK THEIR--UNH!
+Dialogue: 0,0:07:34.97,0:07:36.57,Default,,0,0,0,,{\i1}-NO!\N-u|-||-u{\i0}
+Dialogue: 0,0:07:36.81,0:07:39.37,Default,,0,0,0,,IT'S BEEN A LONG TIME,\NHASN'T IT, TITANS?
+Dialogue: 0,0:07:39.61,0:07:43.05,Default,,0,0,0,,A MONTH? A YEAR? A MILLENNIUM?
+Dialogue: 0,0:07:43.21,0:07:45.77,Default,,0,0,0,,FAR TOO LONG\NFOR MY TASTES, ANYWAY.
+Dialogue: 0,0:07:45.89,0:07:47.05,Default,,0,0,0,,I WAS BEGINNING TO THINK
+Dialogue: 0,0:07:47.17,0:07:49.93,Default,,0,0,0,,I'D NEVER SEE\NYOUR SMILING FACES AGAIN.
+Dialogue: 0,0:07:50.25,0:07:52.65,Default,,0,0,0,,YOU...HOW DID YOU SURVIVE?
+Dialogue: 0,0:07:52.89,0:07:55.41,Default,,0,0,0,,TERRA TOOK YOU DOWN.\NWAY DOWN!
+Dialogue: 0,0:07:56.05,0:07:57.09,Default,,0,0,0,,SLADE.
+Dialogue: 0,0:07:57.25,0:07:58.21,Default,,0,0,0,,I DON'T KNOW WHERE YOU'VE BEEN,
+Dialogue: 0,0:07:58.37,0:07:59.57,Default,,0,0,0,,BUT YOU SHOULDN'T\NHAVE COME BACK.
+Dialogue: 0,0:07:59.73,0:08:00.77,Default,,0,0,0,,I'M STILL READY.
+Dialogue: 0,0:08:01.21,0:08:01.97,Default,,0,0,0,,HMM.
+Dialogue: 0,0:08:02.13,0:08:05.41,Default,,0,0,0,,THAT'S PRECIOUS, ROBIN,\NBUT I DIDN'T COME BACK FOR YOU.
+Dialogue: 0,0:08:06.65,0:08:07.89,Default,,0,0,0,,Um-u
+Dialogue: 0,0:08:24.77,0:08:26.29,Default,,0,0,0,,EVER HAVE ONE OF THOSE DAYS
+Dialogue: 0,0:08:26.49,0:08:28.85,Default,,0,0,0,,WHERE YOU JUST FEEL HAPPY\NTO BE ALIVE?
+Dialogue: 0,0:08:30.93,0:08:31.85,Default,,0,0,0,,DUDE.
+Dialogue: 0,0:08:31.97,0:08:34.05,Default,,0,0,0,,YEAH. SINCE WHEN\NCAN SLADE DO THAT?
+Dialogue: 0,0:08:38.89,0:08:39.69,Default,,0,0,0,,NOT SURE,
+Dialogue: 0,0:08:39.85,0:08:41.25,Default,,0,0,0,,BUT HE WON'T BE\NDOING IT FOR LONG.
+Dialogue: 0,0:08:41.53,0:08:42.69,Default,,0,0,0,,TITANS, GO!
+Dialogue: 0,0:08:49.41,0:08:50.41,Default,,0,0,0,,Um-u
+Dialogue: 0,0:09:05.89,0:09:06.77,Default,,0,0,0,,AH!
+Dialogue: 0,0:09:11.09,0:09:12.01,Default,,0,0,0,,Um-u
+Dialogue: 0,0:09:12.73,0:09:15.45,Default,,0,0,0,,YAH!
+Dialogue: 0,0:09:16.93,0:09:17.73,Default,,0,0,0,,WHOA.
+Dialogue: 0,0:09:17.89,0:09:21.09,Default,,0,0,0,,"WHOA"? THAT'S IT?\NNO CLEVER COMMENT?
+Dialogue: 0,0:09:21.69,0:09:23.69,Default,,0,0,0,,I WAS LOOKING FORWARD TO THAT.
+Dialogue: 0,0:09:26.29,0:09:27.09,Default,,0,0,0,,HAH!
+Dialogue: 0,0:09:28.13,0:09:28.77,Default,,0,0,0,,Um-u
+Dialogue: 0,0:09:29.09,0:09:30.13,Default,,0,0,0,,OH!
+Dialogue: 0,0:09:43.01,0:09:43.89,Default,,0,0,0,,HYAH!
+Dialogue: 0,0:09:44.41,0:09:45.57,Default,,0,0,0,,AAH!
+Dialogue: 0,0:09:57.73,0:09:58.45,Default,,0,0,0,,RAH!
+Dialogue: 0,0:09:58.61,0:10:00.13,Default,,0,0,0,,UNH! UNH! AH!
+Dialogue: 0,0:10:00.29,0:10:01.33,Default,,0,0,0,,UHH!
+Dialogue: 0,0:10:02.25,0:10:03.93,Default,,0,0,0,,TAKE MY WORD FOR IT, ROBIN,
+Dialogue: 0,0:10:04.09,0:10:06.05,Default,,0,0,0,,YOU SHOULDN'T PLAY WITH FIRE.
+Dialogue: 0,0:10:06.69,0:10:07.45,Default,,0,0,0,,UHH!
+Dialogue: 0,0:10:07.89,0:10:08.57,Default,,0,0,0,,Um-u
+Dialogue: 0,0:10:08.97,0:10:11.77,Default,,0,0,0,,IT REALLY HAS BEEN NICE\NSEEING ALL OF YOU AGAIN.
+Dialogue: 0,0:10:15.49,0:10:17.41,Default,,0,0,0,,I JUST WANT THIS DAY TO END!
+Dialogue: 0,0:10:17.57,0:10:20.81,Default,,0,0,0,,I THINK WE BOTH KNOW\NTHIS DAY IS FAR FROM OVER.
+Dialogue: 0,0:10:22.33,0:10:24.05,Default,,0,0,0,,HELLO, BIRTHDAY GIRL.
+Dialogue: 0,0:10:24.21,0:10:25.73,Default,,0,0,0,,READY FOR YOUR PRESENT?
+Dialogue: 0,0:10:26.61,0:10:27.77,Default,,0,0,0,,Um-u
+Dialogue: 0,0:10:31.65,0:10:32.53,Default,,0,0,0,,OHH.
+Dialogue: 0,0:10:32.77,0:10:34.21,Default,,0,0,0,,I HAVE A MESSAGE FOR YOU.
+Dialogue: 0,0:10:36.09,0:10:36.97,Default,,0,0,0,,UHH!
+Dialogue: 0,0:10:37.33,0:10:38.21,Default,,0,0,0,,OH!
+Dialogue: 0,0:10:39.37,0:10:40.81,Default,,0,0,0,,AH!
+Dialogue: 0,0:10:46.73,0:10:50.21,Default,,0,0,0,,IT HAS BEGUN.
+Dialogue: 0,0:10:56.13,0:10:56.97,Default,,0,0,0,,UHH!
+Dialogue: 0,0:11:23.85,0:11:25.45,Default,,0,0,0,,STOP!!
+Dialogue: 0,0:11:46.13,0:11:47.13,Default,,0,0,0,,HOW DID l...?
+Dialogue: 0,0:11:47.25,0:11:49.89,Default,,0,0,0,,YOU MIGHT BE ABLE\NTO STOP TIME, BIRTHDAY GIRL,
+Dialogue: 0,0:11:50.13,0:11:52.01,Default,,0,0,0,,BUT YOU CAN'T STOP ME.
+Dialogue: 0,0:11:52.33,0:11:54.01,Default,,0,0,0,,YOU CAN'T STOP ANY OF IT,\NREALLY.
+Dialogue: 0,0:11:54.17,0:11:58.09,Default,,0,0,0,,I HAVE TO SAY, RAVEN,\NWHEN I FOUND OUT THE TRUTH,
+Dialogue: 0,0:11:58.21,0:12:00.65,Default,,0,0,0,,I WAS VERY IMPRESSED.
+Dialogue: 0,0:12:00.81,0:12:03.57,Default,,0,0,0,,ALL THIS TIME, I HAD NO IDEA
+Dialogue: 0,0:12:03.77,0:12:05.77,Default,,0,0,0,,THE POWER LURKING INSIDE YOU,
+Dialogue: 0,0:12:05.93,0:12:08.49,Default,,0,0,0,,THE GLORIOUS DESTINY\NTHAT AWAITS.
+Dialogue: 0,0:12:08.89,0:12:12.57,Default,,0,0,0,,IT'S ALWAYS THE QUIET ONES,\NISN'T IT?
+Dialogue: 0,0:12:12.89,0:12:14.17,Default,,0,0,0,,UHH.
+Dialogue: 0,0:12:14.37,0:12:16.41,Default,,0,0,0,,BUT, HONESTLY, DID YOU THINK
+Dialogue: 0,0:12:16.57,0:12:18.09,Default,,0,0,0,,YOU COULD JUST\NBLOW OUT THE CANDLES
+Dialogue: 0,0:12:18.21,0:12:20.05,Default,,0,0,0,,AND WISH IT ALL AWAY?
+Dialogue: 0,0:12:20.53,0:12:24.65,Default,,0,0,0,,TODAY IS THE DAY IT BEGINS.
+Dialogue: 0,0:12:24.81,0:12:26.97,Default,,0,0,0,,YOU'VE KNOWN THIS ALL YOUR LIFE.
+Dialogue: 0,0:12:27.17,0:12:29.09,Default,,0,0,0,,IT IS GOING TO HAPPEN.
+Dialogue: 0,0:12:29.21,0:12:33.73,Default,,0,0,0,,AND NO MATTER WHAT YOU WISH,\NNO MATTER WHERE YOU GO,
+Dialogue: 0,0:12:33.93,0:12:36.09,Default,,0,0,0,,NO MATTER HOW YOU SQUIRM,
+Dialogue: 0,0:12:36.25,0:12:39.85,Default,,0,0,0,,THERE IS NOTHING YOU CAN DO\NTO STOP IT.
+Dialogue: 0,0:12:52.85,0:12:53.61,Default,,0,0,0,,AHH.
+Dialogue: 0,0:12:54.81,0:12:55.73,Default,,0,0,0,,RAVEN?
+Dialogue: 0,0:13:08.97,0:13:09.85,Default,,0,0,0,,WHAT IS GOING ON?
+Dialogue: 0,0:13:10.33,0:13:11.29,Default,,0,0,0,,WHY IS SLADE BACK?
+Dialogue: 0,0:13:11.45,0:13:13.05,Default,,0,0,0,,WHERE DID HE GET THOSE POWERS?
+Dialogue: 0,0:13:13.17,0:13:14.73,Default,,0,0,0,,HOW DID YOU STOP TIME?
+Dialogue: 0,0:13:22.33,0:13:24.49,Default,,0,0,0,,L...l'M NOT SURE.
+Dialogue: 0,0:13:26.29,0:13:27.85,Default,,0,0,0,,I NEVER WANTED THIS DAY TO COME.
+Dialogue: 0,0:13:28.09,0:13:30.97,Default,,0,0,0,,AND WHEN IT DID,\NI JUST WANTED IT TO STOP.
+Dialogue: 0,0:13:31.65,0:13:33.17,Default,,0,0,0,,I GUESS I GOT MY WISH.
+Dialogue: 0,0:13:33.45,0:13:34.73,Default,,0,0,0,,WHAT IS HAPPENING?
+Dialogue: 0,0:13:35.17,0:13:36.73,Default,,0,0,0,,IT'S MY BIRTHDAY.
+Dialogue: 0,0:13:41.77,0:13:42.93,Default,,0,0,0,,RAVEN, RUN!
+Dialogue: 0,0:13:46.01,0:13:46.69,Default,,0,0,0,,HYAH!
+Dialogue: 0,0:13:46.85,0:13:48.53,Default,,0,0,0,,UNH! UNH! UNH! YAH!
+Dialogue: 0,0:13:51.09,0:13:53.05,Default,,0,0,0,,[BONES CRACKING]
+Dialogue: 0,0:13:57.81,0:13:58.89,Default,,0,0,0,,Um-u
+Dialogue: 0,0:14:04.69,0:14:06.41,Default,,0,0,0,,I HAVE A MESSAGE FOR YOU,
+Dialogue: 0,0:14:06.81,0:14:08.73,Default,,0,0,0,,AND I WILL DELIVER IT
+Dialogue: 0,0:14:08.89,0:14:10.77,Default,,0,0,0,,WHETHER YOU LIKE IT OR NOT.
+Dialogue: 0,0:14:11.89,0:14:15.53,Default,,0,0,0,,SKIES WILL BURN.\NFLESH WILL BECOME STONE.
+Dialogue: 0,0:14:15.69,0:14:17.97,Default,,0,0,0,,THE SUN WILL SET ON YOUR WORLD,
+Dialogue: 0,0:14:18.17,0:14:20.25,Default,,0,0,0,,NEVER TO RISE AGAIN.
+Dialogue: 0,0:14:25.45,0:14:26.09,Default,,0,0,0,,UHH!
+Dialogue: 0,0:14:27.45,0:14:28.21,Default,,0,0,0,,Um-u
+Dialogue: 0,0:14:28.37,0:14:29.77,Default,,0,0,0,,TIME WON'T WAIT FOREVER.
+Dialogue: 0,0:14:30.13,0:14:32.45,Default,,0,0,0,,YOU CAN'T RUN AWAY\NFROM WHO YOU ARE.
+Dialogue: 0,0:14:32.61,0:14:33.77,Default,,0,0,0,,I CAN TRY.
+Dialogue: 0,0:14:36.57,0:14:37.61,Default,,0,0,0,,ROBIN!
+Dialogue: 0,0:14:41.85,0:14:42.81,Default,,0,0,0,,UHH.
+Dialogue: 0,0:14:43.57,0:14:45.45,Default,,0,0,0,,UHH...
+Dialogue: 0,0:14:57.97,0:14:59.61,Default,,0,0,0,,UHH...UNH!
+Dialogue: 0,0:15:00.61,0:15:02.29,Default,,0,0,0,,I SHOULDN'T HAVE\NDRAGGED YOU INTO THIS.
+Dialogue: 0,0:15:02.49,0:15:03.45,Default,,0,0,0,,ANY OF YOU.
+Dialogue: 0,0:15:04.25,0:15:06.65,Default,,0,0,0,,BUT YOU'RE IN,\NAND YOU NEED TO KNOW.
+Dialogue: 0,0:15:07.29,0:15:09.01,Default,,0,0,0,,I NEED TO TELL YOU.
+Dialogue: 0,0:15:09.33,0:15:12.41,Default,,0,0,0,,WHEN IWAS BORN,\NTHEY LOOKED INTO MY FUTURE.
+Dialogue: 0,0:15:12.85,0:15:13.81,Default,,0,0,0,,ON THIS DAY,
+Dialogue: 0,0:15:14.21,0:15:15.89,Default,,0,0,0,,THE ANNIVERSARY OF MY BIRTH,
+Dialogue: 0,0:15:16.41,0:15:18.77,Default,,0,0,0,,SOMETHING IS SUPPOSED TO HAPPEN.
+Dialogue: 0,0:15:19.05,0:15:20.77,Default,,0,0,0,,SOMETHING VERY BAD.
+Dialogue: 0,0:15:21.17,0:15:24.05,Default,,0,0,0,,THAT'S WHY I DIDN'T\NWANT TO CELEBRATE.
+Dialogue: 0,0:15:24.21,0:15:25.93,Default,,0,0,0,,BUT JUST BECAUSE\NYOU DON'T HAVE A PARTY
+Dialogue: 0,0:15:26.09,0:15:28.17,Default,,0,0,0,,DOESN'T MEAN\NIT'S NOT YOUR BIRTHDAY.
+Dialogue: 0,0:15:28.81,0:15:29.77,Default,,0,0,0,,UHH...
+Dialogue: 0,0:15:30.17,0:15:32.89,Default,,0,0,0,,THE SYMBOL...ON HIS FOREHEAD.
+Dialogue: 0,0:15:33.29,0:15:34.37,Default,,0,0,0,,WHAT DOES IT MEAN?
+Dialogue: 0,0:15:40.61,0:15:41.37,Default,,0,0,0,,Um-u
+Dialogue: 0,0:15:41.69,0:15:42.33,Default,,0,0,0,,UHH!
+Dialogue: 0,0:15:42.49,0:15:43.21,Default,,0,0,0,,AAH!
+Dialogue: 0,0:15:47.01,0:15:49.57,Default,,0,0,0,,IT'S JUST YOU AND ME NOW, KID.
+Dialogue: 0,0:15:58.41,0:15:59.25,Default,,0,0,0,,Um-u
+Dialogue: 0,0:16:01.93,0:16:05.17,Default,,0,0,0,,YOU'RE MAKING THIS MUCH MORE\NDIFFICULT THAN THIS NEEDS TO BE.
+Dialogue: 0,0:16:07.37,0:16:09.61,Default,,0,0,0,,THE MESSAGE MUST BE DELIVERED.
+Dialogue: 0,0:16:37.13,0:16:38.13,Default,,0,0,0,,Um-u
+Dialogue: 0,0:16:47.49,0:16:50.21,Default,,0,0,0,,{\i1}AZARA TH, METRION, XANTHOS!{\i0}
+Dialogue: 0,0:17:00.21,0:17:01.21,Default,,0,0,0,,OH!
+Dialogue: 0,0:17:03.93,0:17:04.97,Default,,0,0,0,,UHH.
+Dialogue: 0,0:17:06.65,0:17:08.65,Default,,0,0,0,,WHAT YOU HAVE CONCEALED\NYOU SHALL BECOME!
+Dialogue: 0,0:17:10.65,0:17:12.45,Default,,0,0,0,,YOU HAVE NO OTHER CHOICE.
+Dialogue: 0,0:17:13.33,0:17:14.33,Default,,0,0,0,,NO!!
+Dialogue: 0,0:17:15.61,0:17:16.25,Default,,0,0,0,,AH!
+Dialogue: 0,0:17:16.41,0:17:18.97,Default,,0,0,0,,THE MESSAGE WILL BE DELIVERED.
+Dialogue: 0,0:17:19.13,0:17:21.49,Default,,0,0,0,,YOUR DESTINY SHALL BE FULFILLED.
+Dialogue: 0,0:17:22.13,0:17:24.33,Default,,0,0,0,,[GROANING]
+Dialogue: 0,0:17:44.17,0:17:45.45,Default,,0,0,0,,[BIRD CAWS]
+Dialogue: 0,0:17:46.77,0:17:48.29,Default,,0,0,0,,[CAWING]
+Dialogue: 0,0:18:00.01,0:18:00.77,Default,,0,0,0,,NO!
+Dialogue: 0,0:18:01.21,0:18:02.69,Default,,0,0,0,,YES.
+Dialogue: 0,0:18:02.93,0:18:04.21,Default,,0,0,0,,LOOK AT IT.
+Dialogue: 0,0:18:04.57,0:18:05.73,Default,,0,0,0,,DRINK IT IN.
+Dialogue: 0,0:18:06.13,0:18:10.13,Default,,0,0,0,,BEHOLD THE WORLD\NYOU ARE DESTINED TO CREATE.
+Dialogue: 0,0:18:11.73,0:18:13.85,Default,,0,0,0,,[ROARING]
+Dialogue: 0,0:18:14.29,0:18:16.61,Default,,0,0,0,,NO! I WON'T DO IT!
+Dialogue: 0,0:18:16.81,0:18:20.05,Default,,0,0,0,,THIS IS JUST A VISION.\NTHIS CAN'T BE REAL!
+Dialogue: 0,0:18:20.21,0:18:21.69,Default,,0,0,0,,THIS IS THE FUTURE.
+Dialogue: 0,0:18:21.93,0:18:23.25,Default,,0,0,0,,YOUR FUTURE.
+Dialogue: 0,0:18:23.41,0:18:25.37,Default,,0,0,0,,IT BEGAN THE DAY YOU WERE BORN,
+Dialogue: 0,0:18:25.65,0:18:27.93,Default,,0,0,0,,AND NOTHING CAN STOP IT.
+Dialogue: 0,0:18:28.37,0:18:30.05,Default,,0,0,0,,THIS WILL COME TO PASS.
+Dialogue: 0,0:18:30.41,0:18:32.53,Default,,0,0,0,,I WILL MAKE SURE OF IT.
+Dialogue: 0,0:18:32.69,0:18:35.69,Default,,0,0,0,,YOU'RE GOING TO\NDESTROY THE WORLD, RAVEN.
+Dialogue: 0,0:18:35.85,0:18:38.45,Default,,0,0,0,,IT'S WRITTEN ALL OVER YOUR FACE.
+Dialogue: 0,0:18:38.61,0:18:41.13,Default,,0,0,0,,NO!!
+Dialogue: 0,0:18:42.81,0:18:43.77,Default,,0,0,0,,[CAWS]
+Dialogue: 0,0:19:00.29,0:19:01.73,Default,,0,0,0,,WE'LL BE IN TOUCH.
+Dialogue: 0,0:19:02.17,0:19:05.29,Default,,0,0,0,,OH, AND HAPPY BIRTHDAY.
+Dialogue: 0,0:19:14.13,0:19:15.09,Default,,0,0,0,,UHH...
+Dialogue: 0,0:19:18.17,0:19:19.77,Default,,0,0,0,,LET'S GO HOME.
+Dialogue: 0,0:19:20.45,0:19:22.97,Default,,0,0,0,,[WAVES LAPPING]
+Dialogue: 0,0:19:23.17,0:19:25.41,Default,,0,0,0,,[TICKING]
+Dialogue: 0,0:19:33.25,0:19:34.13,Default,,0,0,0,,[BANG]
+Dialogue: 0,0:19:45.57,0:19:47.17,Default,,0,0,0,,[NOISEMAKERS]
+Dialogue: 0,0:19:49.57,0:19:51.57,Default,,0,0,0,,UM...SURPRISE?
+Dialogue: 0,0:19:51.73,0:19:53.93,Default,,0,0,0,,LOOK, WE KNOW\NYOU DIDN'T WANT A PARTY,
+Dialogue: 0,0:19:54.33,0:19:56.45,Default,,0,0,0,,BUT AFTER...TODAY...
+Dialogue: 0,0:19:56.77,0:19:58.97,Default,,0,0,0,,WE HOPED THAT\NYOU MIGHT RECONSIDER.
+Dialogue: 0,0:19:59.25,0:20:00.53,Default,,0,0,0,,YOU MAY NOT\NLIKE YOUR BIRTHDAY,
+Dialogue: 0,0:20:00.69,0:20:02.13,Default,,0,0,0,,BUT WE'RE ALL GLAD\NYOU WERE BORN.
+Dialogue: 0,0:20:06.17,0:20:08.13,Default,,0,0,0,,WE'RE GOING TO NEED ICE CREAM.
+Dialogue: 0,0:20:08.53,0:20:09.81,Default,,0,0,0,,HA HA HA!
+Dialogue: 0,0:20:09.97,0:20:10.97,Default,,0,0,0,,COMING RIGHT UP!
+Dialogue: 0,0:20:11.13,0:20:12.13,Default,,0,0,0,,I'LL CUT THE CAKE.
+Dialogue: 0,0:20:12.41,0:20:15.01,Default,,0,0,0,,AND I SHALL\NFETCH THE THROKNAR!
+Dialogue: 0,0:20:16.33,0:20:17.41,Default,,0,0,0,,YOU'RE SURE YOU'RE OK?
+Dialogue: 0,0:20:18.41,0:20:19.77,Default,,0,0,0,,LWILL BE.
+Dialogue: 0,0:20:22.01,0:20:23.97,Default,,0,0,0,,WHAT YOU TOLD ME\NABOUT YOUR DESTINY,
+Dialogue: 0,0:20:24.13,0:20:26.17,Default,,0,0,0,,THAT SOMETHING BAD\NWAS SUPPOSED TO HAPPEN?
+Dialogue: 0,0:20:26.69,0:20:27.93,Default,,0,0,0,,I GUESS IT DID.
+Dialogue: 0,0:20:28.29,0:20:30.21,Default,,0,0,0,,I'M SORRY I COULDN'T STOP IT.
+Dialogue: 0,0:20:32.01,0:20:33.13,Default,,0,0,0,,NO ONE COULD.
+Dialogue: 0,0:20:34.01,0:20:35.57,Default,,0,0,0,,WE WILL FIND SLADE.
+Dialogue: 0,0:20:35.97,0:20:37.93,Default,,0,0,0,,WE'LL FIGURE OUT\NHOW HE DID WHAT HE DID,
+Dialogue: 0,0:20:38.09,0:20:39.49,Default,,0,0,0,,AND WHY HE WAS AFTER YOU.
+Dialogue: 0,0:20:39.65,0:20:42.09,Default,,0,0,0,,BUT RIGHT NOW, YOU'RE SAFE.
+Dialogue: 0,0:20:44.57,0:20:47.33,Default,,0,0,0,,YOU'RE HERE WITH FRIENDS.\NIT'S OVER.
+Dialogue: 0,0:20:52.69,0:20:55.85,Default,,0,0,0,,NO, THIS WAS\NJUST THE BEGINNING.
+Dialogue: 0,0:21:02.25,0:21:05.73,Default,,0,0,0,,THE FIRST TASK IS COMPLETE,\NMASTER.
+Dialogue: 0,0:21:06.49,0:21:08.09,Default,,0,0,0,,THE MESSAGE HAS BEEN SENT.
+Dialogue: 0,0:21:09.25,0:21:11.05,Default,,0,0,0,,THE INSCRIPTIONS ARE IN PLACE.
+Dialogue: 0,0:21:11.69,0:21:13.53,Default,,0,0,0,,SHE KNOWS WHAT SHE MUST DO.
+Dialogue: 0,0:21:14.13,0:21:17.65,Default,,0,0,0,,THE PROPHECY WILL BE FULFILLED.
+Dialogue: 0,0:21:18.13,0:21:20.29,Default,,0,0,0,,{\i1}[VOICE]\NTHEN THE WORLD OF MORTALS{\i0}
+Dialogue: 0,0:21:20.45,0:21:22.81,Default,,0,0,0,,{\i1}SHALL SOON BE ENDED.{\i0}
+Dialogue: 0,0:21:36.29,0:21:38.85,Default,,0,0,0,,N' T-E-E-N T-I-T-A-N-S H"
+Dialogue: 0,0:21:39.01,0:21:41.45,Default,,0,0,0,,{\i1}IJ' TEEN TITANS, LET'S GO! H'{\i0}
+Dialogue: 0,0:21:41.93,0:21:44.45,Default,,0,0,0,,N' T-E-E-N T-I-T-A-N-S H"
+Dialogue: 0,0:21:44.61,0:21:47.09,Default,,0,0,0,,{\i1}IJ' TEEN TITANS, LET'S GO! H'{\i0}
+Dialogue: 0,0:21:47.49,0:21:50.01,Default,,0,0,0,,N' T-E-E-N T-I-T-A-N-S H"
+Dialogue: 0,0:21:50.17,0:21:52.65,Default,,0,0,0,,{\i1}IJ' TEEN TITANS, LET'S GO! H'{\i0}
